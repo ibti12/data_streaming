@@ -1,0 +1,4 @@
+v1
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0299_1764692593.json","timestamp":1764692593258,"batchId":1}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0300_1764692601.json","timestamp":1764692601273,"batchId":1}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0301_1764692609.json","timestamp":1764692609286,"batchId":1}

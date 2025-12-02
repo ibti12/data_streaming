@@ -1,0 +1,64 @@
+version: "3.9"
+
+# Create this network before running:
+#   docker network create spark
+#
+# Scale workers example:
+#   docker compose up --scale spark-worker=3 -d
+#
+networks:
+  spark:
+    
+volumes:
+  spark_data:
+
+services:
+
+  # ==================== Spark Master ====================
+  spark-master:
+    image: apache/spark:${SPARK_VERSION:-latest}
+    container_name: spark-master
+    restart: unless-stopped
+    command: >
+      bash -c "/opt/spark/sbin/start-master.sh && tail -f /dev/null"
+    ports:
+      - "${SPARK_MASTER_WEBUI_PORT:-8080}:8080"
+      - "${SPARK_MASTER_PORT:-7077}:7077"
+    environment:
+      SPARK_MASTER_HOST: 0.0.0.0
+      SPARK_MASTER_PORT: ${SPARK_MASTER_PORT:-7077}
+      SPARK_MASTER_WEBUI_PORT: ${SPARK_MASTER_WEBUI_PORT:-8080}
+      SPARK_PUBLIC_DNS: "${SPARK_PUBLIC_DNS:-localhost}"
+    volumes:
+      - spark_data:/opt/spark/work-dir
+      - ./spark-data:/opt/spark/data
+    networks:
+      - spark
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  # ==================== Spark Worker ====================
+  spark-worker:
+    image: apache/spark:${SPARK_VERSION:-latest}
+    container_name: spark-worker-1
+    restart: unless-stopped
+    depends_on:
+      spark-master:
+        condition: service_healthy
+    command: >
+      bash -c "/opt/spark/sbin/start-worker.sh spark://spark-master:7077 && tail -f /dev/null"
+    ports:
+      - "${SPARK_WORKER_WEBUI_PORT:-8081}:8081"
+    environment:
+      SPARK_WORKER_CORES: ${SPARK_WORKER_CORES:-2}
+      SPARK_WORKER_MEMORY: ${SPARK_WORKER_MEMORY:-2g}
+      SPARK_WORKER_WEBUI_PORT: ${SPARK_WORKER_WEBUI_PORT:-8081}
+      SPARK_PUBLIC_DNS: "${SPARK_PUBLIC_DNS:-localhost}"
+    volumes:
+      - spark_data:/opt/spark/work-dir
+      - ./spark-data:/opt/spark/data
+    networks:
+      - spark

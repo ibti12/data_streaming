@@ -1,0 +1,4 @@
+{"order_id": 1, "customer_id": 101, "product": "Laptop", "amount": 1200, "quantity": 1, "timestamp": "2025-12-02 12:00:00"}
+{"order_id": 2, "customer_id": 102, "product": "Mouse", "amount": 25, "quantity": 2, "timestamp": "2025-12-02 12:05:00"}
+{"order_id": 3, "customer_id": 101, "product": "Laptop", "amount": 600, "quantity": 1, "timestamp": "2025-12-02 12:10:00"}
+{"order_id": 4, "customer_id": 103, "product": "Keyboard", "amount": 550, "quantity": 1, "timestamp": "2025-12-02 12:15:00"}

@@ -1,0 +1,5 @@
+v1
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0183_1764687596.json","timestamp":1764687596111,"batchId":2}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0184_1764687604.json","timestamp":1764687604126,"batchId":2}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0185_1764687612.json","timestamp":1764687612159,"batchId":2}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0186_1764687620.json","timestamp":1764687620212,"batchId":2}

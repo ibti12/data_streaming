@@ -1,0 +1,11 @@
+v1
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/order_1764683227.json","timestamp":1764683227388,"batchId":150}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/order_1764683229.json","timestamp":1764683229398,"batchId":150}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/order_1764683231.json","timestamp":1764683231411,"batchId":150}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/order_1764683233.json","timestamp":1764683233422,"batchId":150}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/order_1764683235.json","timestamp":1764683235433,"batchId":150}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/order_1764683237.json","timestamp":1764683237448,"batchId":150}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/order_1764683239.json","timestamp":1764683239456,"batchId":150}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/order_1764683241.json","timestamp":1764683241464,"batchId":150}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/order_1764683243.json","timestamp":1764683243474,"batchId":150}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/order_1764683245.json","timestamp":1764683245484,"batchId":150}

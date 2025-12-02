@@ -1,0 +1,15 @@
+v1
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0547_1764694580.json","timestamp":1764694580695,"batchId":5}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0548_1764694588.json","timestamp":1764694588703,"batchId":5}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0549_1764694596.json","timestamp":1764694596715,"batchId":5}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0550_1764694604.json","timestamp":1764694604720,"batchId":5}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0551_1764694612.json","timestamp":1764694612736,"batchId":5}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0552_1764694620.json","timestamp":1764694620745,"batchId":5}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0553_1764694628.json","timestamp":1764694628753,"batchId":5}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0554_1764694636.json","timestamp":1764694636765,"batchId":5}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0555_1764694644.json","timestamp":1764694644781,"batchId":5}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0556_1764694652.json","timestamp":1764694652787,"batchId":5}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0557_1764694660.json","timestamp":1764694660803,"batchId":5}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0558_1764694668.json","timestamp":1764694668805,"batchId":5}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0559_1764694676.json","timestamp":1764694676814,"batchId":5}
+{"path":"file:///C:/Users/pc/streaming/spark-data/data/input/orders_batch_0560_1764694684.json","timestamp":1764694684822,"batchId":5}

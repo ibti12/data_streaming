@@ -1,0 +1,6 @@
+{"order_id": 42030, "customer_id": 1016, "product": "Phone", "amount": 706.21, "quantity": 2, "timestamp": "2025-12-02T17:28:41.702862"}
+{"order_id": 66858, "customer_id": 1006, "product": "Phone", "amount": 824.22, "quantity": 3, "timestamp": "2025-12-02T17:28:41.702862"}
+{"order_id": 10545, "customer_id": 1005, "product": "Headphones", "amount": 258.98, "quantity": 3, "timestamp": "2025-12-02T17:28:41.702862"}
+{"order_id": 16515, "customer_id": 1020, "product": "Phone", "amount": 855.0, "quantity": 1, "timestamp": "2025-12-02T17:28:41.702862"}
+{"order_id": 51600, "customer_id": 1020, "product": "Laptop", "amount": 1002.42, "quantity": 3, "timestamp": "2025-12-02T17:28:41.702862"}
+{"order_id": 32582, "customer_id": 1017, "product": "Speaker", "amount": 266.99, "quantity": 1, "timestamp": "2025-12-02T17:28:41.702862"}

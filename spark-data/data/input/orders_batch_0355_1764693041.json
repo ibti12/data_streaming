@@ -1,0 +1,8 @@
+{"order_id": 69523, "customer_id": 1001, "product": "Tablet", "amount": 721.45, "quantity": 2, "timestamp": "2025-12-02T17:30:41.853202"}
+{"order_id": 42336, "customer_id": 1002, "product": "Speaker", "amount": 178.79, "quantity": 1, "timestamp": "2025-12-02T17:30:41.853202"}
+{"order_id": 59149, "customer_id": 1016, "product": "Phone", "amount": 822.3, "quantity": 3, "timestamp": "2025-12-02T17:30:41.853202"}
+{"order_id": 72218, "customer_id": 1019, "product": "Headphones", "amount": 61.77, "quantity": 3, "timestamp": "2025-12-02T17:30:41.853202"}
+{"order_id": 30599, "customer_id": 1003, "product": "Phone", "amount": 805.28, "quantity": 3, "timestamp": "2025-12-02T17:30:41.853202"}
+{"order_id": 95793, "customer_id": 1015, "product": "Smartwatch", "amount": 422.68, "quantity": 2, "timestamp": "2025-12-02T17:30:41.853202"}
+{"order_id": 47981, "customer_id": 1009, "product": "Camera", "amount": 675.59, "quantity": 1, "timestamp": "2025-12-02T17:30:41.853202"}
+{"order_id": 50443, "customer_id": 1009, "product": "Camera", "amount": 865.71, "quantity": 3, "timestamp": "2025-12-02T17:30:41.853202"}
