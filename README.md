@@ -88,6 +88,3 @@ py output_modes_comparison.py
   * **State Memory** : taille de l’état pour les agrégations
   * **Batch Duration** : durée de traitement de chaque micro-batch
 
-
-Veux‑tu que je fasse ça ?
-```
