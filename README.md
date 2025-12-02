@@ -1,6 +1,4 @@
-Parfait ! On peut ajouter ces instructions à la section Lab 2 dans ton README pour que ce soit clair quels scripts lancer. Voici une version mise à jour du README.md avec ces détails inclus :
 
-```markdown
 # Streaming Labs - E-Commerce Orders
 
 Ce repository contient deux laboratoires Spark Streaming pour le suivi et l'analyse des commandes e-commerce en temps réel.
